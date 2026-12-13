@@ -1,0 +1,6 @@
+{
+  "name": "الكنز المفقود | رحلة في سورة الإسراء",
+  "description": "لعبة مغامرات تعليمية تفاعلية لطالبات المرحلة الثانوية لاكتشاف كنوز سورة الإسراء (٧٨–٨٧) عبر خريطة الكنز المفقود.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
